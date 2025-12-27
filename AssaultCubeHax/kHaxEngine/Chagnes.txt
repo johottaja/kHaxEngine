@@ -1,0 +1,2 @@
+﻿added readbytearray to memorymanager
+added writefloat with float parameter

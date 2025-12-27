@@ -1,0 +1,9 @@
+﻿Clear
+List (hacks or modules)
+Info (hack identifier)
+Change (hack identifer, property name, value)
+Set (hack identifer, value)
+Toggle (hack identifier)
+Enable (hack identifier)
+Disable (hack identifier)
+Recalculate, Rec (all or hack identifier)

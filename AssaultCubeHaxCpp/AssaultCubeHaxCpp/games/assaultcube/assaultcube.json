@@ -1,0 +1,73 @@
+{
+  "window-name": "AssaultCube",
+  "mode": "32",
+  "freeze-hacks": [
+    {
+      "identifiers": [ "noammo", "uam", "nam" ],
+      "module": "ac_client.exe",
+      "base-offset": "0x0010F4F4",
+      "pointer-path": [ "0x150" ],
+      "type": "int32",
+      "target-value": "999999",
+      "update-interval": "200"
+    },
+    {
+      "identifiers": [ "noarmor", "uar", "nar" ],
+      "module": "ac_client.exe",
+      "base-offset": "0x0010F4F4",
+      "pointer-path": [ "0xFC" ],
+      "type": "int32",
+      "target-value": "999999",
+      "update-interval": "200"
+    },
+    {
+      "identifiers": [ "nohealth", "uh", "nh" ],
+      "module": "ac_client.exe",
+      "base-offset": "0x0010F4F4",
+      "pointer-path": [ "0xF8" ],
+      "type": "int32",
+      "target-value": "999999",
+      "update-interval": "200"
+    }
+  ],
+  "patch-hacks": [
+    {
+      "identifiers": [ "norecoil", "nr" ],
+      "module": "ac_client.exe",
+      "base-offset": "0x62020",
+      "original-bytes": [ "0x55", "0x8B", "0xEC" ],
+      "replace-bytes": [ "0xC2", "0x08", "0x00" ]
+    },
+    {
+      "identifiers": [ "rateoffire", "rof" ],
+      "module": "ac_client.exe",
+      "base-offset": "0x637E4",
+      "original-bytes": [ "0x89", "0x0A" ],
+      "replace-bytes": [ "0x90", "0x90" ]
+    },
+    {
+      "identifiers": [ "noknockback", "nkb", "kb" ],
+      "module": "ac_client.exe",
+      "base-offset": "0x2EA80",
+      "original-bytes": [ "0x83", "0xEC", "0x10" ],
+      "replace-bytes": [ "0xC2", "0x04", "0x00" ]
+    }
+  ],
+  "custom-hacks": {
+    "aimbot": {
+      "entity-list-module": "ac_client.exe",
+      "entity-list-base-offset": "0x10F4F8",
+      "entity-list-pointer-path": "0x04",
+      "local-player-module": "ac_client.exe",
+      "local-player-base-offset": "0x10F4F4",
+      "name-offset": "0x225",
+      "health-offset": "0xF8",
+      "head-x-offset": "0x04",
+      "head-y-offset": "0x08",
+      "head-z-offset": "0x0C",
+      "yaw-offset": "0x40",
+      "pitch-offset": "0x44"
+
+    }
+  }
+}

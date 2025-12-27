@@ -1,0 +1,8 @@
+{
+  "hacks": [
+    {
+      "identifier": "unlimited-health",
+      "address":  "0xffff"
+    }
+  ]
+}
